@@ -1,0 +1,14 @@
+src/Symfony/Component/ExpressionLanguage/Tests/Node/ConditionalNodeTest.php
+  h_44235ea8856697 52-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "694b9a6dd0ec1c1d8b0e8508aba6db26a129d17a",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
