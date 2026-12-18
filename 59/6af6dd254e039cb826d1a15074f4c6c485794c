@@ -1,0 +1,14 @@
+src/Symfony/Component/DependencyInjection/Tests/EnvVarProcessorTest.php
+  h_44235ea8856697 843
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "596af6dd254e039cb826d1a15074f4c6c485794c",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
