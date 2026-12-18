@@ -1,0 +1,28 @@
+src/Symfony/Bridge/PhpUnit/Tests/DeprecationErrorHandler/fake_vendor/acme/outdated-lib/outdated_file.php
+  h_44235ea8856697 2-10,13
+src/Symfony/Bridge/PhpUnit/Tests/SimplePhpunitTest.php
+  h_44235ea8856697 37-39,70-71,73
+src/Symfony/Component/HttpKernel/Attribute/MapQueryParameter.php
+  h_44235ea8856697 30,34
+src/Symfony/Component/Translation/Bridge/Crowdin/CrowdinProvider.php
+  h_44235ea8856697 316,330,344,374
+src/Symfony/Component/VarDumper/Cloner/VarCloner.php
+  h_44235ea8856697 39
+src/Symfony/Component/VarDumper/Tests/Caster/StubCasterTest.php
+  h_44235ea8856697 272-276
+src/Symfony/Contracts/Cache/CacheInterface.php
+  h_44235ea8856697 34,36-41
+src/Symfony/Contracts/HttpClient/HttpClientInterface.php
+  h_44235ea8856697 28-29,34-35,37-38,40,42-43,47-48,50-51,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2eff4dcda31512f009e9e923642fa45b718a84d1",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
