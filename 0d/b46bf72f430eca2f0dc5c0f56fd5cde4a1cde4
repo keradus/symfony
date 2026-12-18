@@ -1,0 +1,40 @@
+src/Symfony/Bundle/FrameworkBundle/Tests/Controller/RedirectControllerTest.php
+  h_44235ea8856697 585
+src/Symfony/Bundle/SecurityBundle/DependencyInjection/MainConfiguration.php
+  h_44235ea8856697 173
+src/Symfony/Component/BrowserKit/Tests/HttpBrowserTest.php
+  h_44235ea8856697 80
+src/Symfony/Component/ErrorHandler/Tests/ErrorHandlerTest.php
+  h_44235ea8856697 462
+src/Symfony/Component/Form/Tests/AbstractRequestHandlerTestCase.php
+  h_44235ea8856697 489
+src/Symfony/Component/HttpClient/Tests/NoPrivateNetworkHttpClientTest.php
+  h_44235ea8856697 327,373,414,443,569
+src/Symfony/Component/HttpKernel/Tests/EventListener/RouterListenerTest.php
+  h_44235ea8856697 212,214
+src/Symfony/Component/HttpKernel/Tests/HttpCache/EsiTest.php
+  h_44235ea8856697 266,328
+src/Symfony/Component/HttpKernel/Tests/HttpCache/HttpCacheTest.php
+  h_44235ea8856697 1414,1441,1645,1698,1755,2406,2430,2458
+src/Symfony/Component/Serializer/Tests/Normalizer/AbstractObjectNormalizerTest.php
+  h_44235ea8856697 2102
+src/Symfony/Component/Serializer/Tests/SerializerTest.php
+  h_44235ea8856697 2202
+src/Symfony/Component/Validator/Tests/Validator/RecursiveValidatorTest.php
+  h_44235ea8856697 1046,1301,1304,1337
+src/Symfony/Component/VarDumper/Tests/Command/Descriptor/CliDescriptorTest.php
+  h_44235ea8856697 74
+src/Symfony/Component/Webhook/Tests/Server/TransportTest.php
+  h_44235ea8856697 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0db46bf72f430eca2f0dc5c0f56fd5cde4a1cde4",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
