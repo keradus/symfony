@@ -1,0 +1,15 @@
+src/Symfony/Component/Messenger/Tests/Middleware/HandleMessageMiddlewareTest.php
+  h_44235ea8856697 206,360
+  h_44235ea8856697 207,361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "802b7344f8896f04e0be8dd8008df723097f5cf1",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
