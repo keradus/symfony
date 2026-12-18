@@ -1,0 +1,16 @@
+src/Symfony/Bundle/FrameworkBundle/Tests/DependencyInjection/XmlFrameworkExtensionTest.php
+  h_44235ea8856697 21
+src/Symfony/Component/Mime/Tests/Header/HeadersTest.php
+  h_44235ea8856697 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f2f59bec5a1c817847b88c99f4af4282031f766e",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
