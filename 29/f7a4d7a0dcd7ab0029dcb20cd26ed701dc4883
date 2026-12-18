@@ -1,0 +1,16 @@
+src/Symfony/Component/HttpFoundation/Tests/HeaderUtilsTest.php
+  h_44235ea8856697 251-253,255-256,259
+src/Symfony/Component/Mime/Tests/Header/UnstructuredHeaderTest.php
+  h_44235ea8856697 269,274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "29f7a4d7a0dcd7ab0029dcb20cd26ed701dc4883",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
