@@ -1,0 +1,14 @@
+src/Symfony/Component/Serializer/Tests/Normalizer/AbstractNormalizerTest.php
+  h_44235ea8856697 369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a5761419bd7940bc5a1a4bb247ac61c20c882122",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
