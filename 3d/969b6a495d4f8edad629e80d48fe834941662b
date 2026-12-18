@@ -1,0 +1,16 @@
+src/Symfony/Component/Cache/Tests/Traits/RedisTraitTest.php
+  h_44235ea8856697 55
+src/Symfony/Component/Validator/Tests/Validator/RecursiveValidatorTest.php
+  h_44235ea8856697 1182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3d969b6a495d4f8edad629e80d48fe834941662b",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
