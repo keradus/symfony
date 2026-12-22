@@ -1,0 +1,44 @@
+src/Symfony/Bridge/PhpUnit/DeprecationErrorHandler.php
+  h_44235ea8856697 367
+src/Symfony/Component/DomCrawler/Tests/CrawlerTest.php
+  h_44235ea8856697 255,286
+src/Symfony/Component/HttpClient/Tests/Psr18ClientTest.php
+  h_44235ea8856697 221
+src/Symfony/Component/HttpKernel/HttpCache/HttpCache.php
+  h_44235ea8856697 760
+src/Symfony/Component/HttpKernel/Tests/HttpCache/AbstractSurrogateTest.php
+  h_44235ea8856697 22
+src/Symfony/Component/Mailer/Bridge/Mailchimp/Transport/MandrillApiTransport.php
+  h_44235ea8856697 156
+src/Symfony/Component/Mailer/Tests/Transport/AbstractApiTransportTest.php
+  h_44235ea8856697 107,126
+src/Symfony/Component/Mime/Tests/Crypto/DkimSignerTest.php
+  h_44235ea8856697 113,115,117,119,310
+src/Symfony/Component/Notifier/Bridge/Discord/Tests/DiscordTransportTest.php
+  h_44235ea8856697 77
+src/Symfony/Component/Notifier/Bridge/GoogleChat/Tests/GoogleChatTransportTest.php
+  h_44235ea8856697 172
+src/Symfony/Component/Notifier/Bridge/LightSms/Tests/LightSmsTransportTest.php
+  h_44235ea8856697 83
+src/Symfony/Component/Notifier/Bridge/MicrosoftTeams/Tests/MicrosoftTeamsTransportTest.php
+  h_44235ea8856697 209
+src/Symfony/Component/Notifier/Bridge/RocketChat/Tests/RocketChatTransportTest.php
+  h_44235ea8856697 69
+src/Symfony/Component/Notifier/Bridge/SmsBiuras/Tests/SmsBiurasTransportTest.php
+  h_44235ea8856697 97
+src/Symfony/Component/Notifier/Bridge/Telegram/Tests/TelegramTransportTest.php
+  h_44235ea8856697 1114
+src/Symfony/Component/Security/Http/Tests/RememberMe/PersistentRememberMeHandlerTest.php
+  h_44235ea8856697 735,738
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8e9fd581c4bbc9028177458d889c6e6a36da4ee7",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
