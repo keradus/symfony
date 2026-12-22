@@ -1,0 +1,14 @@
+src/Symfony/Component/HttpKernel/Tests/HttpCache/HttpCacheTest.php
+  h_44235ea8856697 1735,1767,1794
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "90d859a90fff9fd3fd94c70a907dcbe0ac8228b0",
+  "prompts": {},
+  "humans": {
+    "h_44235ea8856697": {
+      "author": "Dariusz Ruminski <dariusz.ruminski@gmail.com>"
+    }
+  }
+}
